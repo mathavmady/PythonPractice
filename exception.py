@@ -42,3 +42,24 @@ class BankAccount:
 
 b=BankAccount(10000)
 b.withdraw(100)
+
+#Exception Chaining
+
+#Implicit
+try:
+    print(10/0)
+except ZeroDivisionError:
+    raise RuntimeError("Exception Occurs")
+
+#Explicit
+try:
+    print(10/0)
+except ZeroDivisionError as e:
+    raise RuntimeError("Exception Occurs") from e
+
+# Explicit with None
+
+try:
+    print(10/0)
+except ZeroDivisionError:
+    raise RuntimeError("Exception Occurs") from None
