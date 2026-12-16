@@ -21,3 +21,15 @@ class Child(Parent):
 
 c=Child()
 c.home()
+
+#Duck typing
+class Parent:
+    def home(self):
+        print("Parent home")
+
+class Child: 
+    def home(self,p):
+        p.home()
+p=Parent()
+c=Child()
+c.home(p)

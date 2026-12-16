@@ -1,10 +1,11 @@
 #single inheritance
 class Parent:
+    a=10
     def home(self):
         print("Parent")
 class Child(Parent):
     def factory(self):
-        print("Child")
+        print("Child",self.a)
 
 c=Child()
 c.factory()
